@@ -11,10 +11,10 @@
     <img src="https://img.shields.io/badge/%E3%83%88%E3%83%A9%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E3%81%AA%E3%81%97-4caf50?style=flat-square" alt="トラッキングなし" />
   </p>
 
-  <p>iPhone 用の MapSift は App Store で。無料、広告なし、App 内課金なし。</p>
+  <p>iPhone 用の MapSift は App Store で。無料、広告なし。任意のチップで解放される機能はありません。</p>
   <p class="langs"><a href="README.md">English</a> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp;·&nbsp; <a href="README.zh-TW.md">繁體中文</a> &nbsp;·&nbsp; <b>日本語</b> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a> &nbsp;·&nbsp; <a href="README.de.md">Deutsch</a> &nbsp;·&nbsp; <a href="README.fr.md">Français</a> &nbsp;·&nbsp; <a href="README.es.md">Español</a></p>
   <br/>
-  <img src="assets/ja/Hero.png" width="100%" alt="iPhone と iPhone Duo の MapSift"/>
+  <img src="assets/ja/Header.png" width="100%" alt="iPhone と iPhone Duo の MapSift"/>
 </div>
 
 <br/>
@@ -98,7 +98,7 @@ Apple マップとそのデータパートナー（大衆点評など）から�
 ありません。経路は、選択した Apple マップ、高徳地図、百度地図、騰訊地図のいずれかで開きます。
 
 **料金はかかりますか？**
-MapSift は無料です。広告や App 内課金はなく、アカウント登録も必要ありません。
+MapSift は無料で、広告もアカウント登録もありません。すべての機能が無料で、「MapSift について」にあるチップは任意で、何も解放しません。
 
 ## 法的情報とサポート
 

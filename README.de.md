@@ -11,10 +11,10 @@
     <img src="https://img.shields.io/badge/Kein%20Tracking-4caf50?style=flat-square" alt="Kein Tracking" />
   </p>
 
-  <p>MapSift für iPhone im App Store. Kostenlos, ohne Werbung und ohne In-App-Käufe.</p>
+  <p>MapSift für iPhone im App Store. Kostenlos und ohne Werbung. Freiwilliges Trinkgeld schaltet nichts frei.</p>
   <p class="langs"><a href="README.md">English</a> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp;·&nbsp; <a href="README.zh-TW.md">繁體中文</a> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a> &nbsp;·&nbsp; <b>Deutsch</b> &nbsp;·&nbsp; <a href="README.fr.md">Français</a> &nbsp;·&nbsp; <a href="README.es.md">Español</a></p>
   <br/>
-  <img src="assets/de/Hero.png" width="100%" alt="MapSift auf iPhone und iPhone Duo"/>
+  <img src="assets/de/Header.png" width="100%" alt="MapSift auf iPhone und iPhone Duo"/>
 </div>
 
 <br/>
@@ -98,7 +98,7 @@ Eine Kartensuche liefert nur eine begrenzte Zahl von Orten. Sobald du ein Suchge
 Nein. Routen öffnen sich in Apple Karten, Amap, Baidu Maps oder Tencent Maps, je nach deiner Wahl.
 
 **Was kostet die App?**
-MapSift ist kostenlos. Es gibt weder Werbung noch In-App-Käufe, und ein Konto ist nicht nötig.
+MapSift ist kostenlos, ohne Werbung und ohne Konto. Alle Funktionen sind kostenlos; das freiwillige Trinkgeld unter „Über MapSift“ schaltet nichts frei.
 
 ## Rechtliches und Support
 

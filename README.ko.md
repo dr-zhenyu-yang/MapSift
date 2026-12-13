@@ -11,10 +11,10 @@
     <img src="https://img.shields.io/badge/%EC%B6%94%EC%A0%81%20%EC%97%86%EC%9D%8C-4caf50?style=flat-square" alt="추적 없음" />
   </p>
 
-  <p>iPhone용 MapSift는 App Store에서. 무료이며 광고와 앱 내 구입이 없습니다.</p>
+  <p>iPhone용 MapSift는 App Store에서. 무료이며 광고가 없습니다. 선택 사항인 팁으로 열리는 기능은 없습니다.</p>
   <p class="langs"><a href="README.md">English</a> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp;·&nbsp; <a href="README.zh-TW.md">繁體中文</a> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <b>한국어</b> &nbsp;·&nbsp; <a href="README.de.md">Deutsch</a> &nbsp;·&nbsp; <a href="README.fr.md">Français</a> &nbsp;·&nbsp; <a href="README.es.md">Español</a></p>
   <br/>
-  <img src="assets/ko/Hero.png" width="100%" alt="iPhone과 iPhone Duo의 MapSift"/>
+  <img src="assets/ko/Header.png" width="100%" alt="iPhone과 iPhone Duo의 MapSift"/>
 </div>
 
 <br/>
@@ -98,7 +98,7 @@ Apple 지도와 그 데이터 파트너(예: 다중뎬핑)에서 제공합니다
 아니요. 경로는 선택한 Apple 지도, Amap, Baidu 지도 또는 Tencent 지도에서 열립니다.
 
 **요금이 있나요?**
-MapSift는 무료입니다. 광고와 앱 내 구입이 없으며 계정 등록도 필요 없습니다.
+MapSift는 무료이며 광고와 계정 등록이 없습니다. 모든 기능이 무료이고, MapSift에 관하여의 팁은 선택 사항이며 아무것도 열지 않습니다.
 
 ## 법률 정보 및 지원
 

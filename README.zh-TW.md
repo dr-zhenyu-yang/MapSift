@@ -11,10 +11,10 @@
     <img src="https://img.shields.io/badge/%E4%B8%8D%E8%BF%BD%E8%B9%A4-4caf50?style=flat-square" alt="不追蹤" />
   </p>
 
-  <p>iPhone 版 MapSift 在 App Store 免費提供，沒有廣告，也沒有 App 內購買。</p>
+  <p>iPhone 版 MapSift 在 App Store 免費提供，沒有廣告。可以自願贊助，贊助不解鎖任何功能。</p>
   <p class="langs"><a href="README.md">English</a> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp;·&nbsp; <b>繁體中文</b> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a> &nbsp;·&nbsp; <a href="README.de.md">Deutsch</a> &nbsp;·&nbsp; <a href="README.fr.md">Français</a> &nbsp;·&nbsp; <a href="README.es.md">Español</a></p>
   <br/>
-  <img src="assets/zh-Hant/Hero.png" width="100%" alt="MapSift 在 iPhone 和 iPhone Duo 上"/>
+  <img src="assets/zh-Hant/Header.png" width="100%" alt="MapSift 在 iPhone 和 iPhone Duo 上"/>
 </div>
 
 <br/>
@@ -98,7 +98,7 @@
 不提供。路線會在 Apple 地圖、高德地圖、百度地圖或騰訊地圖中開啟，具體由你選擇。
 
 **需要付費嗎？**
-MapSift 免費提供，沒有廣告和 App 內購買，也無需註冊帳號。
+MapSift 免費提供，沒有廣告，也無需註冊帳號。所有功能都免費；關於頁裡的贊助是自願的，不解鎖任何功能。
 
 ## 法律與支援
 

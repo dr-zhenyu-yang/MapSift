@@ -11,10 +11,10 @@
     <img src="https://img.shields.io/badge/%E4%B8%8D%E8%B7%9F%E8%B8%AA-4caf50?style=flat-square" alt="不跟踪" />
   </p>
 
-  <p>iPhone 上的 MapSift 在 App Store 免费提供，没有广告，也没有内购。</p>
+  <p>iPhone 上的 MapSift 在 App Store 免费提供，没有广告。可以自愿打赏，打赏不解锁任何功能。</p>
   <p class="langs"><a href="README.md">English</a> &nbsp;·&nbsp; <b>简体中文</b> &nbsp;·&nbsp; <a href="README.zh-TW.md">繁體中文</a> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a> &nbsp;·&nbsp; <a href="README.de.md">Deutsch</a> &nbsp;·&nbsp; <a href="README.fr.md">Français</a> &nbsp;·&nbsp; <a href="README.es.md">Español</a></p>
   <br/>
-  <img src="assets/zh-Hans/Hero.png" width="100%" alt="MapSift 在 iPhone 和 iPhone Duo 上"/>
+  <img src="assets/zh-Hans/Header.png" width="100%" alt="MapSift 在 iPhone 和 iPhone Duo 上"/>
 </div>
 
 <br/>
@@ -98,7 +98,7 @@
 不提供。路线会在 Apple 地图、高德地图、百度地图或腾讯地图中打开，具体由你选择。
 
 **需要付费吗？**
-MapSift 免费提供，没有广告和内购，也无需注册账号。
+MapSift 免费提供，没有广告，也无需注册账号。所有功能都免费；关于页里的打赏是自愿的，不解锁任何功能。
 
 ## 法律与支持
 

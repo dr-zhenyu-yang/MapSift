@@ -11,10 +11,10 @@
     <img src="https://img.shields.io/badge/Aucun%20suivi-4caf50?style=flat-square" alt="Aucun suivi" />
   </p>
 
-  <p>MapSift pour iPhone sur l’App Store. Gratuit, sans publicité ni achats intégrés.</p>
+  <p>MapSift pour iPhone sur l’App Store. Gratuit et sans publicité. Les pourboires facultatifs ne débloquent rien.</p>
   <p class="langs"><a href="README.md">English</a> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp;·&nbsp; <a href="README.zh-TW.md">繁體中文</a> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a> &nbsp;·&nbsp; <a href="README.de.md">Deutsch</a> &nbsp;·&nbsp; <b>Français</b> &nbsp;·&nbsp; <a href="README.es.md">Español</a></p>
   <br/>
-  <img src="assets/fr/Hero.png" width="100%" alt="MapSift sur iPhone et iPhone Duo"/>
+  <img src="assets/fr/Header.png" width="100%" alt="MapSift sur iPhone et iPhone Duo"/>
 </div>
 
 <br/>
@@ -98,7 +98,7 @@ Une recherche sur une carte renvoie un nombre limité de lieux. Une fois la zone
 Non. Les itinéraires s’ouvrent dans Apple Plans, Amap, Baidu Maps ou Tencent Maps, selon votre choix.
 
 **Combien coûte l’app ?**
-MapSift est gratuite. Elle n’a ni publicité ni achats intégrés, et ne demande aucun compte.
+MapSift est gratuite, sans publicité et sans compte. Toutes les fonctions sont gratuites ; les pourboires facultatifs dans À propos de MapSift ne débloquent rien.
 
 ## Mentions légales et assistance
 
